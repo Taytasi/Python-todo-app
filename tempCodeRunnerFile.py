@@ -1,0 +1,1 @@
+fn.agregar_tarea(fn.tareas)
